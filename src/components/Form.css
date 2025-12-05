@@ -1,0 +1,46 @@
+
+.delivery-box {
+    display: flex;
+    flex-direction: row;
+
+}
+.delivery-box select {
+    max-width: 150px;
+    font-family: inherit;
+    margin-left: 39px;
+}
+form {
+    border: 1px solid #333;
+    padding: 20px;
+    max-width: 400px;
+    border-radius: 10px;
+}
+.input-group {
+    display: flex;
+    margin-bottom: 10px;
+}
+label {
+    width: 100px;
+}
+input,
+select,
+textarea {
+    flex: 1;
+    padding: 3px 5px;
+}
+.submit-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+.checkbox-input {
+    flex: 0;
+}
+.radio-button {
+    margin-right: 10px;
+}
+.conditions {
+    width: 300px;
+    margin-left: 10px;
+}

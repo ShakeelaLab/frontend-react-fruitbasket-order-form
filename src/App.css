@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+/* ------------------------------- 1. Global Styles -------------------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Nunito", sans-serif;
+}
+h1 {
+    margin: 30px 0 20px 30px;
+}
+.outer-container {
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 30px;
+}
+section button {
+    padding: 10px;
+}
+.inner-button {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+}
+.inner-button button {
+    background-color: #8ECAE6;
+    border: transparent;
+}
+.inner-button button:first-child {
+    padding: 11px;
+}
+.inner-button button:hover{
+    background-color: #FFB703;
+}
+.reset-button, .form-button {
+    margin: 10px 0;
+    padding: 10px;
+    font-size: 20px;
+    font-family: inherit;
+    font-weight: 800;
+    color: white;
+    background-color: #219EBC;
+    border-radius: 5px;
+    border: transparent;
+    cursor: pointer;
+}
+.reset-button:hover, .form-button:hover {
+    background-color: #023047;
+}
